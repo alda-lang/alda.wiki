@@ -46,3 +46,4 @@ Optionally choose only a certain part of your score to be played / exported, by 
 - waveform synthesis
 - a "sampler" instrument
 - harness the power of randomness
+- modular scores, scores referring to (or consisting of) other scores
