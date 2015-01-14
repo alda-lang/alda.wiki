@@ -1,16 +1,5 @@
 Nothing to see here, move along.
 
-# Ideas
-
-## Syntax working, needs implementation
-
-- durations
-- pitches/octaves
-- notes/rests
-- chords
-- markers
-- attributes
-
 ## To do
 
 - advanced rhythm (tuplets/"cram", seconds/milliseconds)
