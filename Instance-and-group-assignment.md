@@ -37,7 +37,7 @@ The way Alda assigns instances is slightly complicated, but ultimately lends its
 
         clarinet: g g g g2.                # clarinet 1
         cello "thor": g b d > g2.          # cello 1
-        thor/clarinet: g d < b g2.         # cello 1 (still) and clarinet 1 (still)
+        thor/clarinet: g < d b g2.         # cello 1 (still) and clarinet 1 (still)
 
     Again, the key thing to remember is that **a new instance of an instrument is created whenever a stock instrument is called with any nickname, either as part of a group or not.**
 
