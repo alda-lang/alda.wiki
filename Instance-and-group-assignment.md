@@ -25,7 +25,7 @@ The way Alda assigns instances is slightly complicated, but ultimately lends its
         flute "bill": c d e f g2.  # flute 2
         flute "bob":  e f g a b2.  # flute 3
 
-    Another example: If there is already a clarinet 1 and there is already a cello 1 nicknamed 'thor', then the call `thor/clarinet 'band':` will refer to the same instance of cello (cello 1, 'thor'), but a *new* clarinet instance (clarinet 2) because a nickname, 'band' is being given to this group, and 'clarinet' refers to the stock instrument, not any particular named instance of clarinet. On the other hand, `thor/clarinet:` in the same scenario will refer to cello 1 and clarinet 1, the same instances that were already in use.
+Another example: If there is already a clarinet 1 and there is already a cello 1 nicknamed 'thor', then the call `thor/clarinet 'band':` will refer to the same instance of cello (cello 1, 'thor'), but a *new* clarinet instance (clarinet 2) because a nickname, 'band' is being given to this group, and 'clarinet' refers to the stock instrument, not any particular named instance of clarinet. On the other hand, `thor/clarinet:` in the same scenario will refer to cello 1 and clarinet 1, the same instances that were already in use.
 
     Example 1:
 
