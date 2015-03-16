@@ -1,4 +1,4 @@
-Alda's syntax for notes is heavily inspired by MML. 
+Alda's syntax for [[notes]] is heavily inspired by MML. 
 
 # Components
 
