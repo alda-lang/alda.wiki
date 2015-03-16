@@ -1,8 +1,8 @@
 Alda's syntax for [[notes]] is heavily inspired by MML. 
 
-# Components
+### Components
 
-## Octave
+#### Octave
 
 Western music theory divides pitches into repeating groups of 12 notes, e.g. (ascending) `c c# d d# e f f# g g# a a# b (next octave) c c# d`, etc. The combination of the letter pitch (e.g. C#) and the octave determines the frequency of the note in Hz. Octave is expressed as a number, typically between 1 and 7, corresponding to scientific notation. For example, middle C and A440 are both in octave 4, which is the default octave in Alda. Just like in MML, the octave is set separately from the notes themselves - i.e. it's not "attached to" or "part of" the note, rather, each note looks at the current octave in order to determine its pitch. 
 
@@ -12,7 +12,7 @@ You can set the octave two ways:
 
 `<` decreases current octave by 1. `>` increases current octave by 1.
 
-## Duration 
+#### Duration 
 
 Duration in Alda (as in MML) is expressed in note lengths from standard music notation, in number form. 4 is a quarter note, 2 is a half note, 1 is a whole note, etc. 
 
@@ -30,13 +30,13 @@ A special feature of Alda is that you can use non-standard numbers as note durat
 
 Alda keeps track of both the current octave and the current default note duration as notes are processed sequentially in a score. Each time a note duration is specified, that duration becomes the new default note duration. Each note that follows, when no note duration is specified, will have the default note duration. At the beginning of each instrument part, the default octave is 4 and the default note duration is 4 (i.e. a quarter note, 1 beat). 
 
-## Letter pitch 
+#### Letter pitch 
 
 A note in Alda is expressed as a letter from a-g, any number of accidentals (optional), and a note duration (also optional).
 
 Flats and sharps will decrease/increase the pitch by one half step, e.g. C + 1/2 step = C#. Flats and sharps are expressed in Alda as - and +, and you can have multiple sharps or multiple flats, or even combine them, if you'd like. e.g. `c++` = C double-sharp = D. 
 
-# Example 
+### Example 
 
 The following is a 1-octave B major scale, ascending and descending, starting in octave 4:
 
