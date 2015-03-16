@@ -1,3 +1,5 @@
+*Note: this hasn't yet been implemented, and is currently just a spec.*
+
 Play a file:
  
     alda demo.alda
