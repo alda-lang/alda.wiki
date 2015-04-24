@@ -1,4 +1,4 @@
-**Voices** provide a way to subdivide an instrument into its own separate parts, which play simultaneously. This can be useful for polyphonic instruments, that is, instruments that can play more than one [[note]] at a time, e.g. guitar, piano. 
+**Voices** provide a way to subdivide an instrument into its own separate parts, which play simultaneously. This can be useful for polyphonic instruments, that is, instruments that can play more than one [[note|notes]] at a time, e.g. guitar, piano. 
 
 ### Example 
 
