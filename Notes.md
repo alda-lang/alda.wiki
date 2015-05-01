@@ -4,7 +4,7 @@ Alda's syntax for **notes** is heavily inspired by [MML](http://www.nullsleep.co
 
 #### Octave
 
-Western music theory divides pitches into repeating groups of 12 notes, e.g. (ascending) `c c# d d# e f f# g g# a a# b (next octave) c c# d`, etc. The combination of the letter pitch (e.g. C#) and the octave determines the frequency of the note in Hz. Octave is expressed as a number, typically between 1 and 7, corresponding to scientific notation. For example, middle C and A440 are both in octave 4, which is the default octave in Alda. Just like in MML, the octave is set separately from the notes themselves - i.e. it's not "attached to" or "part of" the note, rather, each note looks at the current octave in order to determine its pitch. 
+Western music theory divides pitches into repeating groups of 12 notes, e.g. (ascending) `c c# d d# e f f# g g# a a# b (next octave) c c# d`, etc. The combination of the letter pitch (e.g. C#) and the octave determines the frequency of the note in Hz. Octave is expressed as a number, typically between 1 and 7, corresponding to [scientific pitch notation](http://en.wikipedia.org/wiki/Scientific_pitch_notation). For example, middle C and A440 are both in octave 4, which is the default octave in Alda. Just like in MML, the octave is set separately from the notes themselves - i.e. it's not "attached to" or "part of" the note, rather, each note looks at the current octave in order to determine its pitch. 
 
 You can set the octave two ways:
 
