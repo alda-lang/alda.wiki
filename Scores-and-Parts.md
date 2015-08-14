@@ -33,7 +33,7 @@ Keep in mind that Alda is still keeping track of each instrument's volume, tempo
     trumpet: d d d d d d d d
     
     # not in sync, trombone starts earlier
-    trumpet/trombone: d e f g a b- c d
+    trumpet/trombone: d e f g a b- > c d
 
 **Ex. 4**
 
@@ -41,7 +41,7 @@ Keep in mind that Alda is still keeping track of each instrument's volume, tempo
     trombone: r1~1 # (rest for 8 beats) 
 
     # in sync 
-    trumpet/trombone: d e f g a b- c d
+    trumpet/trombone: d e f g a b- > c d
 
 **Ex. 5**
 
@@ -49,7 +49,7 @@ Keep in mind that Alda is still keeping track of each instrument's volume, tempo
     d d d d d d d d %scaleTime
 
     trumpet/trombone: 
-    @scaleTime d e f g a b- c d
+    @scaleTime d e f g a b- > c d
 
 Alda chooses not to force instrument parts to sync up when used as a group in order to allow composers the freedom to experiment with multiple instruments playing the same notes in different ways. For example, you could give the instruments different tempos and/or note durations and have them play the same notes:
 
