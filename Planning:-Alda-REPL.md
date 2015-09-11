@@ -16,7 +16,8 @@
 - [ ] **:export** should save the audio, and take the same options as the CLI command for saving a script as wav, mp3, etc. Maybe we should infer from the file ending what type of encoding the user wants.
 - [X] **:load (filename)** should load a score into memory and leave it open for editing
 - [ ] TODO: figure out some sensible way to edit the score in progress... Maybe just an **:edit** command that opens the temp file in an $EDITOR subprocess
-- [ ] **:play** should play the score from the top. Should take optional args to start/end at a certain marker or minute/second mark.
+- [X] **:play** should play the score from the top. 
+    - [ ] Should take optional args to start/end at a certain marker or minute/second mark.
 - [ ] **:stop** should stop any currently playing audio
 - [ ] **:pause** should pause any currently playing audio
 - [ ] **:help** should display available commands with descriptions. :help <command> should display options.
