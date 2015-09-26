@@ -1,1 +1,1 @@
-Documentation somewhat under construction.
+*Psst... the Official Alda Docs™ are actually [here](https://github.com/alda-lang/alda/blob/master/doc/index.md).*
