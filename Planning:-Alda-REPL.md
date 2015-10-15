@@ -20,7 +20,7 @@
     - [ ] Should take optional args to start/end at a certain marker or minute/second mark.
 - [ ] **:stop** should stop any currently playing audio
 - [ ] **:pause** should pause any currently playing audio
-- [ ] **:help** should display available commands with descriptions. :help <command> should display options.
+- [X] **:help** should display available commands with descriptions. :help <command> should display options.
 
 # Features
 
